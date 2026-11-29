@@ -32,7 +32,7 @@ I aim to make each repository easy to review: explain the problem, show the resu
 
 ## Explore my projects
 
-[Investor Intelligence](#ai-powered-investor-intelligence-platform) · [Invoice ML](#vendor-invoice-intelligence) · [Power BI Dashboard](#blinkit-grocery-sales-dashboard)
+[Investor Intelligence](#ai-powered-investor-intelligence-platform) · [Invoice ML](#vendor-invoice-intelligence) · [Power BI Dashboard](#blinkit-grocery-sales-dashboard) · [KitchenSync](#kitchensync-hackathon-prototype)
 
 Select a project, open the code, or try the deployed Investor demo. Click the expandable sections for implementation details.
 
@@ -108,6 +108,28 @@ An interactive Power BI dashboard for exploring sales by product category, outle
 - Built following the Data Tutorials walkthrough using its practice dataset, with credit in the repository.
 
 **Tools:** Power BI · DAX · Python · pandas
+
+</details>
+
+---
+
+### [KitchenSync - Hackathon Prototype](https://github.com/rishavdebsen/kitchensync)
+
+A voice-first kitchen restocking demo for Indian households: the cook speaks ingredient requests in Hindi or Hinglish, the app checks stock, and places simulated store orders within the owner's wallet and spending rules.
+
+[![Open repository](https://img.shields.io/badge/OPEN-CODE-0F6B4F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishavdebsen/kitchensync)
+
+<details>
+<summary><b>See features, tools, and testing scope</b></summary>
+
+
+- Parses Hindi/Hinglish and English speech (browser Web Speech API) into item and quantity requests, confirms by voice, and asks aloud when a quantity is missing.
+- Tracks household stock, prices each basket across three simulated stores, and places demo orders immediately or on a schedule within wallet, budget, and per-order limits.
+- Starts with one command: docker compose up, then open localhost:3000. No keys or env file needed.
+
+**Tools:** HTML · CSS · JavaScript · Web Speech API · Docker
+
+**Testing scope:** stores, prices, and the wallet are simulated demo data; no real orders or money. 21 in-browser behavior assertions pass (open index.html?fulltest). Docker startup is verified by a GitHub Actions workflow that builds the image and checks the app answers on port 3000. Live microphone capture depends on the browser's speech service and is not covered by automated tests. Built during a hackathon with AI assistance.
 
 </details>
 

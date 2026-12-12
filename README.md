@@ -115,6 +115,8 @@ An interactive Power BI dashboard for exploring sales by product category, outle
 
 ### [KitchenSync - Hackathon Prototype](https://github.com/rishavdebsen/kitchensync)
 
+Built for the Scaler × Wispr Flow Hackathon; shortlisted for the Bengaluru finale on 13 Dec 2026 (written confirmation pending).
+
 A voice-first kitchen restocking demo for Indian households: the cook speaks ingredient requests in Hindi or Hinglish, the app checks stock, and places simulated store orders within the owner's wallet and spending rules.
 
 [![Open repository](https://img.shields.io/badge/OPEN-CODE-0F6B4F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishavdebsen/kitchensync)
@@ -139,6 +141,10 @@ A voice-first kitchen restocking demo for Indian households: the cook speaks ing
 
 - In my projects, I use SQL and Python to prepare data, compare models, and build interactive tools.
 - My interests sit at the intersection of business intelligence, automation, and practical AI applications.
+
+## Certifications
+
+- Microsoft Azure Essentials Professional Certificate by Microsoft and LinkedIn
 
 ## Tools I use
 
